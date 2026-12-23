@@ -157,7 +157,7 @@ jobs:
       - name: Install iOS dependencies
         if: env.turbo_cache_hit != 1
         run: |
-          yarn example react-native spm
+          yarn example react-native spm add --deintegrate --yes
 
       - name: Build example for iOS
         run: |

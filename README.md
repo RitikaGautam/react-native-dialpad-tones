@@ -19,7 +19,12 @@ There are no audio files to bundle, and it works offline. It only plays the soun
 npm install react-native-dialpad-tones
 ```
 
-**React Native:** run `npx pod-install` for iOS, then rebuild the app. The library contains native code, so it does not run in Expo Go; use a development build. It needs React Native's New Architecture and is developed against React Native 0.89.
+**React Native:** rebuild the app after installing. On iOS, this depends on what your app uses:
+
+- Swift Package Manager (the default for new apps): the next build picks up the library. To refresh it by hand, run `npx react-native spm update`.
+- CocoaPods: run `npx pod-install` before you rebuild.
+
+The library contains native code, so it does not run in Expo Go; use a development build. It needs React Native's New Architecture and is developed against React Native 0.89.
 
 **React:** nothing else to do. `react-native` is an optional dependency and is not needed on the web.
 
