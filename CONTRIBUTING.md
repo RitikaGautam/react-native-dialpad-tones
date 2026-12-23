@@ -55,6 +55,12 @@ To run the example app on iOS:
 yarn example ios
 ```
 
+To run the example on the web (React Native Web at `/`, plain React at `/react.html`):
+
+```sh
+yarn example web
+```
+
 Make sure your code passes TypeScript:
 
 ```sh

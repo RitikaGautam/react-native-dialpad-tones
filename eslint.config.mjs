@@ -24,6 +24,11 @@ export default defineConfig([
     },
   },
   {
+    // Plain React code, where React Native's style rules do not apply.
+    files: ['src/web/**', 'example/web/**'],
+    rules: { 'react-native/no-inline-styles': 'off' },
+  },
+  {
     ignores: ['node_modules/', 'lib/', 'example/dist/'],
   },
 ]);

@@ -1,12 +1,10 @@
-import { Text, View, StyleSheet } from 'react-native';
-import { multiply } from 'react-native-dialpad-tones';
-
-const result = multiply(3, 7);
+import { StyleSheet, View } from 'react-native';
+import { Dialer } from 'react-native-dialpad-tones';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Result: {result}</Text>
+      <Dialer />
     </View>
   );
 }
@@ -16,5 +14,6 @@ const styles = StyleSheet.create({
     flex: 1,
     alignItems: 'center',
     justifyContent: 'center',
+    backgroundColor: '#ffffff',
   },
 });

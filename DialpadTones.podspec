@@ -15,6 +15,7 @@ Pod::Spec.new do |s|
 
   s.source_files = "ios/**/*.{h,m,mm,swift,cpp}"
   s.public_header_files = "ios/include/*.h"
+  s.frameworks = "AVFoundation", "UIKit"
 
   install_modules_dependencies(s)
 end

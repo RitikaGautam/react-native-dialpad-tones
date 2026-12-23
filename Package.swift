@@ -31,6 +31,10 @@ let package = Package(
       cxxSettings: [
         .define("DEBUG", .when(configuration: .debug)),
         .define("NDEBUG", .when(configuration: .release)),
+      ],
+      linkerSettings: [
+        .linkedFramework("AVFoundation"),
+        .linkedFramework("UIKit"),
       ]
     ),
   ],
