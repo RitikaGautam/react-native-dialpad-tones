@@ -1,6 +1,6 @@
 {
   "name": "react-native-dialpad-tones",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Play DTMF (dial pad) tones in React, React Native and React Native Web, like the phone's default dialer",
   "main": "./lib/module/index.js",
   "react-native": "./lib/module/index.native.js",
