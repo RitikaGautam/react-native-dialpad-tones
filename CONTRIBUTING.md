@@ -21,13 +21,7 @@ yarn
 
 > Since the project relies on Yarn workspaces, you cannot use [`npm`](https://github.com/npm/cli) for development without manually migrating.
 
-For iOS development, the example app uses Swift Package Manager. Run the following once after cloning the project. It needs [CocoaPods](https://cocoapods.org/) installed, to remove the CocoaPods setup that the Xcode project comes with:
-
-```sh
-yarn example react-native spm add --deintegrate
-```
-
-After changing native dependencies, run:
+The example app uses Swift Package Manager on iOS. `yarn example ios` sets it up for you, so you do not need CocoaPods. Before you open the project in Xcode for the first time, or after changing native dependencies, run:
 
 ```sh
 yarn example react-native spm update

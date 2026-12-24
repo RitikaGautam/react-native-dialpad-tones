@@ -154,11 +154,6 @@ jobs:
         with:
           xcode-version: ${{ env.XCODE_VERSION }}
 
-      - name: Install iOS dependencies
-        if: env.turbo_cache_hit != 1
-        run: |
-          yarn example react-native spm add --deintegrate --yes
-
       - name: Build example for iOS
         run: |
           yarn turbo run build:ios --cache-dir="${{ env.TURBO_CACHE_DIR }}"

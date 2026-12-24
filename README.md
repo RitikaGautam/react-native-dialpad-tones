@@ -2,6 +2,8 @@
 
 Play DTMF (dial pad) tones when a number is pressed, like the phone's default dialer.
 
+<img src="docs/dialer.png" width="600" alt="The dialer in its default light design, and customized with dark, rounded square keys" />
+
 One package and one API for:
 
 | Platform | How the tone is made |
@@ -148,12 +150,24 @@ A key is one of `'0'` to `'9'`, `'*'` or `'#'`, always as a string. Any other ke
 
 ## Example app
 
+You need [Node.js](https://nodejs.org/) 22.11 or newer.
+
 ```sh
+git clone https://github.com/RitikaGautam/react-native-dialpad-tones.git
+cd react-native-dialpad-tones
+corepack enable
 yarn
-yarn example web      # React Native Web at /, plain React at /react.html, customized at /custom.html
-yarn example android
-yarn example ios
 ```
+
+| Platform | Command | You also need |
+| --- | --- | --- |
+| Web | `yarn example web` | A browser |
+| Android | `yarn example android` | Android Studio, and a phone or emulator |
+| iOS | `yarn example ios` | A Mac with Xcode. CocoaPods is not needed |
+
+The web example has three pages: React Native Web at `/`, plain React at `/react.html` and a customized design at `/custom.html`.
+
+The first Android and iOS builds download React Native's native code, so they can take several minutes. Later builds are much faster.
 
 ## Contributing
 
