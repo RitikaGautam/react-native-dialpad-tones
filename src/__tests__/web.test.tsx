@@ -178,6 +178,18 @@ describe('Dialer', () => {
     expect(onChangeNumber.mock.calls.flat()).toEqual(['123', '124']);
   });
 
+  it('keeps the delete button under the keys in a stretched layout', () => {
+    act(() =>
+      root.render(<Dialer defaultNumber="1" keySize={60} columnGap={10} />)
+    );
+
+    const row = container.querySelector<HTMLElement>(
+      '[aria-label="Delete"]'
+    )!.parentElement!;
+    expect(row.style.width).toBe('200px');
+    expect(row.style.justifyContent).toBe('flex-end');
+  });
+
   it('can be customized', () => {
     renderDialer({
       defaultNumber: '1234',

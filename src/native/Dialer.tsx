@@ -28,6 +28,7 @@ export function Dialer(props: DialerProps) {
   const iconSize = keySize * 0.42;
   const deleteSize = { width: iconSize, height: iconSize * 0.75 };
   const size = { width: keySize, height: keySize };
+  const padWidth = keySize * 3 + columnGap * 2;
 
   const showDelete = props.showDeleteButton !== false;
 
@@ -42,7 +43,7 @@ export function Dialer(props: DialerProps) {
           style={[
             styles.number,
             {
-              width: keySize * 3 + columnGap * 2,
+              width: padWidth,
               fontSize: getNumberSize(text),
               color: colors.number,
             },
@@ -58,7 +59,14 @@ export function Dialer(props: DialerProps) {
         onKeyLongPress={dialer.onKeyLongPress}
       />
       {showDelete && (
-        <View style={[styles.actions, size, { marginTop: rowGap }]}>
+        // As wide as the keys, so that the button stays under them when the
+        // container is stretched by its parent.
+        <View
+          style={[
+            styles.actions,
+            { width: padWidth, height: keySize, marginTop: rowGap },
+          ]}
+        >
           {number !== '' && (
             <Pressable
               accessibilityRole="button"
@@ -103,7 +111,7 @@ const styles = StyleSheet.create({
     marginBottom: 48,
     textAlign: 'center',
   },
-  actions: { alignSelf: 'flex-end' },
+  actions: { alignItems: 'flex-end' },
   button: { alignItems: 'center', justifyContent: 'center' },
   dimmed: { opacity: 0.5 },
   overlay: { position: 'absolute' },

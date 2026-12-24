@@ -32,6 +32,7 @@ export function Dialer(props: DialerProps) {
   const { number } = dialer;
   const text = props.formatNumber?.(number) ?? number;
   const iconSize = keySize * 0.42;
+  const padWidth = keySize * 3 + columnGap * 2;
   const size: CSSProperties = {
     ...buttonStyle,
     width: keySize,
@@ -55,7 +56,7 @@ export function Dialer(props: DialerProps) {
         <output
           aria-label="Number"
           style={{
-            width: keySize * 3 + columnGap * 2,
+            width: padWidth,
             height: 50,
             lineHeight: '50px',
             marginBottom: 48,
@@ -77,10 +78,13 @@ export function Dialer(props: DialerProps) {
         onKeyLongPress={dialer.onKeyLongPress}
       />
       {showDelete && (
+        // As wide as the keys, so that the button stays under them when the
+        // container is stretched by its parent.
         <div
           style={{
-            alignSelf: 'flex-end',
-            width: keySize,
+            display: 'flex',
+            justifyContent: 'flex-end',
+            width: padWidth,
             height: keySize,
             marginTop: rowGap,
           }}
