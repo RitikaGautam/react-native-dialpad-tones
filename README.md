@@ -4,6 +4,14 @@ Play DTMF (dial pad) tones when a number is pressed, like the phone's default di
 
 <img src="docs/dialer.png" width="600" alt="The dialer in its default light design, and customized with dark, rounded square keys" />
 
+## Demo
+
+<a href="docs/demo.mp4"><img src="docs/demo.gif" width="280" alt="Numbers being typed and deleted on the dialer" /></a>
+
+[Watch the demo with sound](docs/demo.mp4)
+
+## Platforms
+
 One package and one API for:
 
 | Platform | How the tone is made |
