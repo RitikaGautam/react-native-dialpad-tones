@@ -62,14 +62,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/your-username/react-native-dialpad-tones.git"
+    "url": "git+https://github.com/RitikaGautam/react-native-dialpad-tones.git"
   },
-  "author": "Your Name <you@example.com> (https://github.com/your-username)",
+  "author": "Ritika Gautam (https://github.com/RitikaGautam)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/your-username/react-native-dialpad-tones/issues"
+    "url": "https://github.com/RitikaGautam/react-native-dialpad-tones/issues"
   },
-  "homepage": "https://github.com/your-username/react-native-dialpad-tones#readme",
+  "homepage": "https://github.com/RitikaGautam/react-native-dialpad-tones#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
